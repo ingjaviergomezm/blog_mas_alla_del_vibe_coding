@@ -1,6 +1,6 @@
 # Productividad Agéntica 10x: Cómo Potencializar tu Eficiencia con una Infraestructura de Agentes
 
-*Por Ing. Javier Gómez M. · 7 de marzo de 2026*
+*Por Javier Gómez M. · 7 de marzo de 2026*
 
 ---
 
