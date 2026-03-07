@@ -1,6 +1,6 @@
 # Más Allá del Vibecoding: Cómo Construí una Fábrica de Productividad con Agentes de Inteligencia Artificial
 
-*Por Ing. Javier Gómez M. · 7 de marzo de 2026*
+*Por Javier Gómez M. · 7 de marzo de 2026*
 
 ---
 
