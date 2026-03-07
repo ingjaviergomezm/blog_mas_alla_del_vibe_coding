@@ -244,7 +244,7 @@ La pregunta que te dejo no es *"¿deberías usar IA en tu trabajo?"*, sino mucho
 
 ---
 
-*Si tienes preguntas sobre cómo implementar alguno de estos patrones en tu flujo de trabajo, puedes conectarte conmigo a través de las redes. Esta guía es apenas el comienzo de una conversación mucho más larga.*
+*Si tienes preguntas sobre cómo implementar alguno de estos patrones en tu flujo de trabajo, puedes conectarte conmigo. Esta guía es apenas el comienzo de una conversación mucho más larga.*
 
 ---
 `#AntigravityIDE` `#OrquestaciónDeAgentes` `#ProductividadConIA` `#Agentes` `#MCPs` `#AgenticAI` `#LLMEngineering` `#PHVA`
