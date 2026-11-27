@@ -147,3 +147,9 @@ El futuro del trabajo no se trata de usar IA; se trata de **orquestar una infrae
 
 ---
 `#Productividad10x` `#IAAgentica` `#AntigravityIDE` `#EficienciaLaboral` `#EngineeringExcellence` `#PHVA` `#RAG` `#Orquestacion`
+
+---
+
+## Licencia
+
+© 2026 Ing. Javier Gómez M. — **Todos los derechos reservados.** Puedes leer el artículo, compartir el enlace y citar fragmentos breves con atribución al autor; está prohibido republicarlo, traducirlo, adaptarlo o comercializarlo sin autorización escrita. Términos completos en **[LICENSE](LICENSE)**.
